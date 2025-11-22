@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing — Project After Class</title>
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="../src/output.css" />
+  </head>
+  <body class="min-h-screen flex flex-col bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header
+      class="w-full bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg sticky top-0 z-50"
+    >
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="bg-white/20 backdrop-blur rounded-full p-3 hover:bg-white/30 transition"
+          >
+            <span class="font-bold text-xl">PAC</span>
+          </div>
+          <h1 class="text-xl font-bold hidden sm:inline">
+            Project After Class
+          </h1>
+        </div>
+
+        <nav class="hidden md:flex gap-8 items-center text-sm font-medium">
+          <a href="#" class="hover:text-cyan-100 transition">Home</a>
+          <a href="#" class="hover:text-cyan-100 transition">About</a>
+          <a href="#" class="hover:text-cyan-100 transition">Services</a>
+          <a href="#" class="hover:text-cyan-100 transition">Contact</a>
+          <button
+            class="ml-4 bg-white/20 px-4 py-2 rounded-full text-white border border-white/50 hover:bg-white/30 transition font-semibold"
+          >
+            Login
+          </button>
+        </nav>
+
+        <button
+          aria-label="menu"
+          class="md:hidden p-2 hover:bg-white/20 rounded transition"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section
+        class="bg-gradient-to-br from-cyan-400 via-sky-500 to-blue-600 text-white relative overflow-hidden"
+      >
+        <div class="absolute inset-0 opacity-10">
+          <div
+            class="absolute top-10 left-10 w-72 h-72 bg-white rounded-full blur-3xl"
+          ></div>
+          <div
+            class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"
+          ></div>
+        </div>
+
+        <div
+          class="max-w-6xl mx-auto px-6 py-24 md:py-32 flex flex-col md:flex-row items-center gap-12 relative z-10"
+        >
+          <div class="flex-1">
+            <h2 class="text-5xl md:text-6xl font-extrabold leading-tight mb-4">
+              Solusi Belajar
+              <span class="text-cyan-100">Setelah Jam Sekolah</span>
+            </h2>
+            <p class="text-lg md:text-xl opacity-95 mb-8 leading-relaxed">
+              Tingkatkan skill dengan kursus berkualitas, mentoring personal,
+              dan proyek nyata. Raih kesempatan emas mulai sekarang!
+            </p>
+
+            <div class="flex gap-4 flex-wrap">
+              <a
+                href="#"
+                class="inline-block bg-white text-blue-600 px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl hover:scale-105 transition"
+              >
+                Mulai Gratis
+              </a>
+              <a
+                href="#"
+                class="inline-block bg-white/20 border-2 border-white px-8 py-4 rounded-full font-bold hover:bg-white/30 transition"
+              >
+                Pelajari Lebih Lanjut →
+              </a>
+            </div>
+          </div>
+
+          <div class="flex-1">
+            <img
+              src="user.png"
+              alt="Ilustrasi belajar"
+              class="w-full max-w-md mx-auto rounded-2xl shadow-2xl object-cover"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="max-w-6xl mx-auto px-6 py-20">
+        <div class="text-center mb-12">
+          <h3 class="text-3xl md:text-4xl font-bold mb-4">
+            Layanan Unggulan Kami
+          </h3>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Dapatkan pengalaman belajar terbaik dengan fitur-fitur canggih kami
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article
+            class="p-8 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300 border border-gray-100"
+          >
+            <div
+              class="w-12 h-12 bg-cyan-100 rounded-lg flex items-center justify-center mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-cyan-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"
+                ></path>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold mb-3">Kelas Live Interaktif</h4>
+            <p class="text-gray-600 leading-relaxed">
+              Sesi pembelajaran langsung dengan mentor berpengalaman. Tanya
+              jawab real-time dan belajar bersama.
+            </p>
+          </article>
+
+          <article
+            class="p-8 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300 border border-gray-100"
+          >
+            <div
+              class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-blue-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v2h8v-2zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-2a4 4 0 00-8 0v2h8z"
+                ></path>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold mb-3">Proyek Portfolio</h4>
+            <p class="text-gray-600 leading-relaxed">
+              Kerjakan proyek nyata yang bisa langsung ditambahkan ke
+              portofolio. Siap untuk dunia kerja.
+            </p>
+          </article>
+
+          <article
+            class="p-8 bg-white rounded-xl shadow-md hover:shadow-xl hover:scale-105 transition duration-300 border border-gray-100"
+          >
+            <div
+              class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4"
+            >
+              <svg
+                class="w-6 h-6 text-purple-600"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 005.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.669 0-3.218-.51-4.5-1.385A7.954 7.954 0 009 4.804z"
+                ></path>
+              </svg>
+            </div>
+            <h4 class="text-lg font-bold mb-3">Materi Terstruktur</h4>
+            <p class="text-gray-600 leading-relaxed">
+              Belajar mandiri dengan materi yang terorganisir. Fleksibel sesuai
+              kecepatan dan jadwalmu sendiri.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section
+        class="bg-gradient-to-r from-cyan-500 to-blue-600 text-white py-16"
+      >
+        <div class="max-w-4xl mx-auto px-6 text-center">
+          <h3 class="text-3xl md:text-4xl font-bold mb-4">
+            Siap Untuk Berkembang?
+          </h3>
+          <p class="text-lg opacity-90 mb-8">
+            Bergabunglah dengan ribuan pelajar yang sudah meningkatkan skill
+            mereka
+          </p>
+          <button
+            class="bg-white text-blue-600 px-8 py-3 rounded-full font-bold shadow-lg hover:shadow-xl hover:scale-105 transition"
+          >
+            Daftar Sekarang →
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 mt-12">
+      <div class="max-w-6xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+          <div>
+            <h5 class="text-white font-bold mb-4">Project After Class</h5>
+            <p class="text-sm">
+              Platform belajar untuk meningkatkan skill setelah jam sekolah.
+            </p>
+          </div>
+          <div>
+            <h5 class="text-white font-bold mb-4">Links</h5>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="#" class="hover:text-white transition">Tentang Kami</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition">Kontak</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h5 class="text-white font-bold mb-4">Legal</h5>
+            <ul class="space-y-2 text-sm">
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-white transition"
+                  >Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="border-gray-700" />
+        <p class="text-center text-sm mt-6">
+          © 2025 Project After Class — Ridwan Hidayatulloh.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
